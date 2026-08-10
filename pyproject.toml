@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-trace"
+version = "0.1.0"
+description = "claim = trace: evaluate agent claims against tool evidence. Zero deps."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jérémy Renoult", email = "trinity@trinity-organism.com" }]
+keywords = ["agents", "evaluation", "harness", "claim-trace", "llm"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+[project.scripts]
+claim-trace = "claim_trace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
