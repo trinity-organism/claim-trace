@@ -5,8 +5,9 @@
 Zero dependencies. One idea: *PASS only when the tool trail supports the sentence.*
 
 ```bash
-pip install claim-trace   # or: pip install -e .
-claim-trace demo
+pip install trinity-claim-trace   # PyPI name (claim-trace was taken / blocked)
+# or from source: pip install -e .
+claim-trace demo   # CLI entry point
 ```
 
 ## Why
