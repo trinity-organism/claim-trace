@@ -48,3 +48,9 @@ It is the **public atom** of a larger private practice: claim = trace.
 ## License
 
 MIT · [trinity-organism](https://github.com/trinity-organism)
+
+## Hire surface
+
+Civil: **Jérémy Renoult** · lab: **trinity@trinity-organism.com** · profile: [trinity-organism](https://github.com/trinity-organism)
+
+Part of a private-first production agent OS. This package is the **public evaluation atom** only.
